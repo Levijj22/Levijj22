@@ -1,0 +1,14 @@
+# Your personal settings (Apple team ID, device ID, Steam username)
+config.sh
+
+# Never commit game data or builds
+*.big
+*.app
+*.ipa
+*.mobileprovision
+*.p12
+GeneralsZH/
+GameData/
+build/
+*.log
+.DS_Store
