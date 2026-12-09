@@ -1,13 +1,13 @@
 ### Hi there 👋
 
-I am an SSW Account Manager based in Sydney, Australia.
+I'm SSW's VP of Operations and an Account Manager, based in Sydney, Australia.
 
-I specialize in Business Development and Account Management, working with the SSW sales team to promote and advance the growth of our NSW clientele. My drive for business development and technology fuels me, and I thrive on problem-solving with my "out of the box" mindset.
+I play a key role in Business Development, Sales and Operations, working closely with the SSW sales, operations and executive teams to drive growth and ensure seamless project delivery for our clients. My passion for business development and technology fuels my "out of the box" approach to problem-solving. I find real joy in building AI skills and putting them to work, automating everyday tasks so the team can focus on what matters most.
 
-I will be actively involved in the initial stages of your new project, conducting an initial meeting to discuss your company's requirements and assessing which of our brilliant developers are best suited to your project. At this stage, a team of talented developers and I work together to build a plan for the project ahead, which we call the Specification Review. Following this, using the Specification Review outcome as a roadmap, our top-tier Solution Architects will guide the production team through the new solution, every step of the way. I will continue to ensure the project is running smoothly and that communication is flowing freely.
+I'm involved from the start of each new project. I run the initial meeting to understand your company's requirements and work out which of our developers are the best fit. From there, my team builds a plan for the project, which we call the Specification Review. Our Solution Architects then use it as a roadmap to guide the production team through every stage, and I make sure the project runs smoothly and communication keeps flowing.
 
-He also contributes to the development of the world's best Markdown website editor - TinaCMS.
+I also contribute to the development of the world's best Markdown website editor - [TinaCMS](https://tina.io/).
 
-In my free time, I love to travel and explore new places around the world, immersing myself in different cultures and cuisines. I'm also fascinated by the potential of AI and enjoy utilizing the power of ChatGPT. Additionally, I am a passionate car enthusiast and find the process of assembling and testing engines both challenging and rewarding.
+Outside of work, I love to travel and explore new places around the world, immersing myself in different cultures and cuisines. I'm also big on AI at home. I built my own budget app and a wellness app that connects to my wearables via APIs, and my AI assistant Ava (running on OpenClaw) helps run my entire personal and professional life. I'm a passionate car and motorbike enthusiast, and I enjoy the challenge and reward of assembling and testing engines.
 
-[![Levi's github stats](https://github-readme-stats.vercel.app/api?username=levijj22&theme=dark)](https://github.com/levijj22/github-readme-stats)
+[![Levi's GitHub streak](https://streak-stats.demolab.com?user=levijj22&theme=dark)](https://git.io/streak-stats)
